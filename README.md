@@ -1,5 +1,8 @@
 # アホンボット (Ahonbotto)
 
+# DEPRECATED, USE AT YOUR OWN RISK
+# REWRITTEN AND IMPROVED https://github.com/sugiruu/ahonbotto-dx
+
 [![Node.js CI](https://github.com/skiptirengu/ahonbotto/workflows/Node.js%20CI/badge.svg)](https://github.com/skiptirengu/ahonbotto/actions)
 
 Yet another discord bot.  
